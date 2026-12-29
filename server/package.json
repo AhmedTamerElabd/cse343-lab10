@@ -1,0 +1,20 @@
+{
+  "name": "cse343-lab10-server",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 10 Express + MongoDB Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
